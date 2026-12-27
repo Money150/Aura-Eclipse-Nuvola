@@ -1,5 +1,7 @@
 # Aura Eclipse 6.0.7 · Nuvola · Build 613 ☁️
 
+Orginal Owner: github.com/kekkox88
+
 **Three audio engines. One smart coordinator.**
 
 Aura Eclipse is a MySpoti audio extension developed by **kekkox88**. It searches compatible audio sources using three selectable strategies and an automatic coordination layer.
