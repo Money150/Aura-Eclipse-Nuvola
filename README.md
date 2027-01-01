@@ -1,6 +1,6 @@
 # Aura Eclipse 6.0.7 · Nuvola · Build 613 ☁️
 
-Orginal Owner: github.com/kekkox88
+#### Original Owner: github.com/kekkox88
 
 **Three audio engines. One smart coordinator.**
 
